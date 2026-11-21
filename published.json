@@ -67,10 +67,10 @@
       "tag": "v0.11.8-security-hardened-20261117"
     },
     "keycloak": {
-      "digest": "sha256:c409e80577c1890dbf0d6fbdfa19230b964c92f961bb0756d69368761321da5c",
+      "digest": "sha256:a8ac6ce1f5d188418be9e6c5d2d373ca53a60610947a90ff9d4d93c594c2216b",
       "gate": "pass",
-      "ref": "docker.io/paasup/keycloak:26.8.2-bci15.7-hardened-20261117",
-      "tag": "26.8.2-bci15.7-hardened-20261117"
+      "ref": "docker.io/paasup/keycloak:26.8.2-bci15.7-hardened-20261121",
+      "tag": "26.8.2-bci15.7-hardened-20261121"
     },
     "kyverno": {
       "digest": "sha256:1ba26007f565653cf577309ca1bd2794e4f296ef48ca40ff4877b7c35580ffa5",
