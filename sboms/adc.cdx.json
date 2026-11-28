@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:28c113c2-a623-42ad-a8f2-1aa5b458203f",
+  "serialNumber": "urn:uuid:e5543764-9e63-4fa4-b850-80a2d6bb0ca1",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-17T00:00:29+00:00",
+    "timestamp": "2026-11-28T00:48:00+00:00",
     "tools": {
       "components": [
         {
@@ -20,17 +20,13 @@
       ]
     },
     "component": {
-      "bom-ref": "65781beb-8958-48b0-91db-511883297bf9",
+      "bom-ref": "b6b4f300-4473-4d33-9391-3c0ac7a23add",
       "type": "container",
       "name": "/home/runner/work/hardened-containers/hardened-containers/build-out/image.tar",
       "properties": [
         {
           "name": "aquasecurity:trivy:DiffID",
-          "value": "sha256:414770724e98b6ea930ac9eb08dfc06d0c3d2e09a59bca9b80889f4feab0034d"
-        },
-        {
-          "name": "aquasecurity:trivy:DiffID",
-          "value": "sha256:5aa89de8786b3f887e80db3649e3d585c243036f12f56973e7ce65fc3f1a20b2"
+          "value": "sha256:09f94f3d2b6add98513009fa7ce80f4ddd43f246535400fa9c254b2a7b6b5c0e"
         },
         {
           "name": "aquasecurity:trivy:DiffID",
@@ -38,15 +34,19 @@
         },
         {
           "name": "aquasecurity:trivy:DiffID",
-          "value": "sha256:d7181bd75e361b44677b3286df4fc6484515b47fcf5908a3bb4d9d76a739aae3"
+          "value": "sha256:6632980e004eeaa239bd1c1a33f511bdbfafd16ee8e6735cedd32f748e9087e8"
         },
         {
           "name": "aquasecurity:trivy:DiffID",
-          "value": "sha256:f1c750a1eb4f79ea1053d1aca3055f2a0076820ee2151fa8cc4579ed13475774"
+          "value": "sha256:acfac468ff46da5b0ba6426450e4b0615d525c7f795aa2359bfb4b467c2ddb8a"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:d7181bd75e361b44677b3286df4fc6484515b47fcf5908a3bb4d9d76a739aae3"
         },
         {
           "name": "aquasecurity:trivy:ImageID",
-          "value": "sha256:02deabf5ca23c27df3f274fe2ad940fa3130797369454cc3799695e46af2bdda"
+          "value": "sha256:63c903a4c1d64efc4804ae5dc712c54bc758b6a63bba07db8b255a6f21cd91d8"
         },
         {
           "name": "aquasecurity:trivy:Labels:com.suse.bci.base.authors",
@@ -186,11 +186,11 @@
         },
         {
           "name": "aquasecurity:trivy:Reference",
-          "value": "paasup/adc:0.29.0-security-hardened-20261116"
+          "value": "paasup/adc:0.29.0-security-hardened-20261128"
         },
         {
           "name": "aquasecurity:trivy:RepoTag",
-          "value": "paasup/adc:0.29.0-security-hardened-20261116"
+          "value": "paasup/adc:0.29.0-security-hardened-20261128"
         },
         {
           "name": "aquasecurity:trivy:SchemaVersion",
@@ -198,14 +198,14 @@
         },
         {
           "name": "aquasecurity:trivy:Size",
-          "value": "245204480"
+          "value": "245215232"
         }
       ]
     }
   },
   "components": [
     {
-      "bom-ref": "238afc56-13f6-4132-8da6-107aa618ccaa",
+      "bom-ref": "41473eb5-e1bf-4383-9042-b0747181372b",
       "type": "operating-system",
       "name": "sles",
       "version": "15.7",
@@ -3324,11 +3324,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:5aa89de8786b3f887e80db3649e3d585c243036f12f56973e7ce65fc3f1a20b2"
+          "value": "sha256:6632980e004eeaa239bd1c1a33f511bdbfafd16ee8e6735cedd32f748e9087e8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:219c0d0f96ca7a3ca09b7adada00d55d4557262797e39c3485f39cfbf96b1562"
+          "value": "sha256:07aa2f95b52c4a6a45b2ba51abf6ed0aaabd8ccd8b69869172f629114d3a7603"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3377,11 +3377,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:5aa89de8786b3f887e80db3649e3d585c243036f12f56973e7ce65fc3f1a20b2"
+          "value": "sha256:6632980e004eeaa239bd1c1a33f511bdbfafd16ee8e6735cedd32f748e9087e8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:219c0d0f96ca7a3ca09b7adada00d55d4557262797e39c3485f39cfbf96b1562"
+          "value": "sha256:07aa2f95b52c4a6a45b2ba51abf6ed0aaabd8ccd8b69869172f629114d3a7603"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6268,11 +6268,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:5aa89de8786b3f887e80db3649e3d585c243036f12f56973e7ce65fc3f1a20b2"
+          "value": "sha256:6632980e004eeaa239bd1c1a33f511bdbfafd16ee8e6735cedd32f748e9087e8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:219c0d0f96ca7a3ca09b7adada00d55d4557262797e39c3485f39cfbf96b1562"
+          "value": "sha256:07aa2f95b52c4a6a45b2ba51abf6ed0aaabd8ccd8b69869172f629114d3a7603"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6297,17 +6297,17 @@
       ]
     },
     {
-      "bom-ref": "pkg:rpm/suse/nodejs24@24.22.1-150700.15.21.1?arch=x86_64&distro=sles-15.7",
+      "bom-ref": "pkg:rpm/suse/nodejs24@24.22.3-150700.15.24.1?arch=x86_64&distro=sles-15.7",
       "type": "library",
       "supplier": {
         "name": "SUSE LLC <https://www.suse.com/>"
       },
       "name": "nodejs24",
-      "version": "24.22.1-150700.15.21.1",
+      "version": "24.22.3-150700.15.24.1",
       "hashes": [
         {
           "alg": "MD5",
-          "content": "7bcba0166ae1f94672394e0540d8bb5c"
+          "content": "8dcdc8a07eba1b1149b169452d1ee4e9"
         }
       ],
       "licenses": [
@@ -6317,19 +6317,19 @@
           }
         }
       ],
-      "purl": "pkg:rpm/suse/nodejs24@24.22.1-150700.15.21.1?arch=x86_64&distro=sles-15.7",
+      "purl": "pkg:rpm/suse/nodejs24@24.22.3-150700.15.24.1?arch=x86_64&distro=sles-15.7",
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:5aa89de8786b3f887e80db3649e3d585c243036f12f56973e7ce65fc3f1a20b2"
+          "value": "sha256:6632980e004eeaa239bd1c1a33f511bdbfafd16ee8e6735cedd32f748e9087e8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:219c0d0f96ca7a3ca09b7adada00d55d4557262797e39c3485f39cfbf96b1562"
+          "value": "sha256:07aa2f95b52c4a6a45b2ba51abf6ed0aaabd8ccd8b69869172f629114d3a7603"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
-          "value": "nodejs24@24.22.1-150700.15.21.1.x86_64"
+          "value": "nodejs24@24.22.3-150700.15.24.1.x86_64"
         },
         {
           "name": "aquasecurity:trivy:PkgType",
@@ -6341,11 +6341,11 @@
         },
         {
           "name": "aquasecurity:trivy:SrcRelease",
-          "value": "150700.15.21.1"
+          "value": "150700.15.24.1"
         },
         {
           "name": "aquasecurity:trivy:SrcVersion",
-          "value": "24.22.1"
+          "value": "24.22.3"
         }
       ]
     },
@@ -7799,11 +7799,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:5aa89de8786b3f887e80db3649e3d585c243036f12f56973e7ce65fc3f1a20b2"
+          "value": "sha256:6632980e004eeaa239bd1c1a33f511bdbfafd16ee8e6735cedd32f748e9087e8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:219c0d0f96ca7a3ca09b7adada00d55d4557262797e39c3485f39cfbf96b1562"
+          "value": "sha256:07aa2f95b52c4a6a45b2ba51abf6ed0aaabd8ccd8b69869172f629114d3a7603"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7936,7 +7936,7 @@
   ],
   "dependencies": [
     {
-      "ref": "238afc56-13f6-4132-8da6-107aa618ccaa",
+      "ref": "41473eb5-e1bf-4383-9042-b0747181372b",
       "dependsOn": [
         "pkg:rpm/suse/aaa_base@84.87%2Bgit20180409.04c9dae-150300.10.28.2?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/bash-sh@4.4-150400.27.13.3?arch=x86_64&distro=sles-15.7",
@@ -7970,9 +7970,9 @@
       ]
     },
     {
-      "ref": "65781beb-8958-48b0-91db-511883297bf9",
+      "ref": "b6b4f300-4473-4d33-9391-3c0ac7a23add",
       "dependsOn": [
-        "238afc56-13f6-4132-8da6-107aa618ccaa"
+        "41473eb5-e1bf-4383-9042-b0747181372b"
       ]
     },
     {
@@ -8818,11 +8818,11 @@
       "ref": "pkg:rpm/suse/nodejs-common@6.1-150700.1.4?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
         "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
-        "pkg:rpm/suse/nodejs24@24.22.1-150700.15.21.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/nodejs24@24.22.3-150700.15.24.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
-      "ref": "pkg:rpm/suse/nodejs24@24.22.1-150700.15.21.1?arch=x86_64&distro=sles-15.7",
+      "ref": "pkg:rpm/suse/nodejs24@24.22.3-150700.15.24.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
         "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgcc_s1@16.2.0%2Bgit9497-150000.1.3.3?arch=x86_64&distro=sles-15.7",
