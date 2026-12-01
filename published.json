@@ -1,22 +1,22 @@
 {
   "images": {
     "adc": {
-      "digest": "sha256:b1b2f0e1c1b7ed5cd3160c488e986cef4d910bfd34b4a97c27a2e4be052fc469",
+      "digest": "sha256:d8a2e17d26bcc8b0d5be130862d5caf113214502c1423be460735458ffc8a230",
       "gate": "pass",
-      "ref": "docker.io/paasup/adc:0.29.0-security-hardened-20261128",
-      "tag": "0.29.0-security-hardened-20261128"
+      "ref": "docker.io/paasup/adc:0.29.0-security-hardened-20261201",
+      "tag": "0.29.0-security-hardened-20261201"
     },
     "apisix": {
-      "digest": "sha256:80a9266234c26bb2d120c75902e0e362ec31d22313985872a476fb54cff8e8a8",
+      "digest": "sha256:ec23edc6fa6ffe7983a27d31feed4716b7204facf122bc79a0e2e72bf1e7f101",
       "gate": "pass",
-      "ref": "docker.io/paasup/apisix:3.20.0-security-hardened-20261117",
-      "tag": "3.20.0-security-hardened-20261117"
+      "ref": "docker.io/paasup/apisix:3.20.0-security-hardened-20261201",
+      "tag": "3.20.0-security-hardened-20261201"
     },
     "apisix-ingress-controller": {
-      "digest": "sha256:a222425eaa1a97fa4a3704143c889c004a7c86117bb91cad4f7ca4ba91b9aa1e",
+      "digest": "sha256:7632fb8da3b0ca18e9df953fea6cce7012251d284120010337ada94f9e4eb3e0",
       "gate": "pass",
-      "ref": "docker.io/paasup/apisix-ingress-controller:2.1.0-security-hardened-20261117",
-      "tag": "2.1.0-security-hardened-20261117"
+      "ref": "docker.io/paasup/apisix-ingress-controller:2.1.0-security-hardened-20261201",
+      "tag": "2.1.0-security-hardened-20261201"
     },
     "argocd": {
       "digest": "sha256:3ae1db5a1d4db3d35e032b6509473d94cfb6a622c7251cf659587567c27272d9",
@@ -25,34 +25,34 @@
       "tag": "3.5.4-security-hardened-20261117"
     },
     "background-controller": {
-      "digest": "sha256:d1f889355a1e841f12fe75c78c63a926b2ed25975db475f4ff56d0f78898c3de",
+      "digest": "sha256:adf6450b3d182a80b79216da3caa12387dd57f652d2e3257110da018e3bde6ad",
       "gate": "pass",
-      "ref": "docker.io/paasup/background-controller:v1.19.0-security-hardened-20261117",
-      "tag": "v1.19.0-security-hardened-20261117"
+      "ref": "docker.io/paasup/background-controller:v1.19.0-security-hardened-20261201",
+      "tag": "v1.19.0-security-hardened-20261201"
     },
     "cleanup-controller": {
-      "digest": "sha256:e9b952607a45616e751bc874cc1cce5fcb6ee56d4e31a96e99d3f350e6367a32",
+      "digest": "sha256:2b1d593dee57a42ba3215ab77d37f9f78265933a324843581f919b3e14c2b07d",
       "gate": "pass",
-      "ref": "docker.io/paasup/cleanup-controller:v1.19.0-security-hardened-20261117",
-      "tag": "v1.19.0-security-hardened-20261117"
+      "ref": "docker.io/paasup/cleanup-controller:v1.19.0-security-hardened-20261201",
+      "tag": "v1.19.0-security-hardened-20261201"
     },
     "cloudnative-pg": {
-      "digest": "sha256:8716a3a8b9de3118ca9a20046bbd9e641f0bf1e5f6a2aa30eed84e104aa7e4ae",
+      "digest": "sha256:5666001f974952fa0dc026b6e4f28a3d94519a16b36a371d9324cecae410d187",
       "gate": "pass",
-      "ref": "docker.io/paasup/cloudnative-pg:1.30.1-security-hardened-20261117",
-      "tag": "1.30.1-security-hardened-20261117"
+      "ref": "docker.io/paasup/cloudnative-pg:1.30.1-security-hardened-20261201",
+      "tag": "1.30.1-security-hardened-20261201"
     },
     "cnpg-postgresql": {
-      "digest": "sha256:381206b06b14e929fc9f8a93435a4978e1f5bb285bda3cf4ac267926988b8a7c",
+      "digest": "sha256:e137b28126cb73f32af361f5c058538b58f8af35394742181996bf1d12f7e0d8",
       "gate": "pass",
-      "ref": "docker.io/paasup/cnpg-postgresql:18.7-bci15.7-hardened-20261118",
-      "tag": "18.7-bci15.7-hardened-20261118"
+      "ref": "docker.io/paasup/cnpg-postgresql:18.7-bci15.7-hardened-20261201",
+      "tag": "18.7-bci15.7-hardened-20261201"
     },
     "etcd": {
-      "digest": "sha256:d1b6602c28da2567cadd23a9724acb71dde20aa2b528cab97bdcd10f36ed999d",
+      "digest": "sha256:d7d046187b57972e7685ee364b252592ed907a2d04fb2d5f4b64644374de256d",
       "gate": "pass",
-      "ref": "docker.io/paasup/etcd:3.7.1-security-hardened-20261117",
-      "tag": "3.7.1-security-hardened-20261117"
+      "ref": "docker.io/paasup/etcd:3.7.1-security-hardened-20261201",
+      "tag": "3.7.1-security-hardened-20261201"
     },
     "infisical": {
       "digest": "sha256:a5642f4c0c0e572102e7d65ec98aa843f19a7165b5664b23564f291c208dc741",
@@ -61,46 +61,46 @@
       "tag": "v0.167.11-security-hardened-20261128"
     },
     "infisical-secrets-operator": {
-      "digest": "sha256:4eb7c710a28d593f51587dcb3b66f0bb1864cdaab6d1d77f41b1629080993229",
+      "digest": "sha256:908e415dedd4ba240047382633ad8b5f24740bd2a030b8b7d6649ada1645be35",
       "gate": "pass",
-      "ref": "docker.io/paasup/infisical-secrets-operator:v0.11.8-security-hardened-20261117",
-      "tag": "v0.11.8-security-hardened-20261117"
+      "ref": "docker.io/paasup/infisical-secrets-operator:v0.11.8-security-hardened-20261201",
+      "tag": "v0.11.8-security-hardened-20261201"
     },
     "keycloak": {
-      "digest": "sha256:a8ac6ce1f5d188418be9e6c5d2d373ca53a60610947a90ff9d4d93c594c2216b",
+      "digest": "sha256:331e05f312355432cfa9dd9baa733a52dacb2b9a51e286ecd65bf2e8a95abbe5",
       "gate": "pass",
-      "ref": "docker.io/paasup/keycloak:26.8.2-bci15.7-hardened-20261121",
-      "tag": "26.8.2-bci15.7-hardened-20261121"
+      "ref": "docker.io/paasup/keycloak:26.8.2-bci15.7-hardened-20261201",
+      "tag": "26.8.2-bci15.7-hardened-20261201"
     },
     "kyverno": {
-      "digest": "sha256:1ba26007f565653cf577309ca1bd2794e4f296ef48ca40ff4877b7c35580ffa5",
+      "digest": "sha256:d457afaac513e1a39d707acbf70767602a080d8af2dc0ee4bef2272a447da03d",
       "gate": "pass",
-      "ref": "docker.io/paasup/kyverno:v1.19.0-security-hardened-20261117",
-      "tag": "v1.19.0-security-hardened-20261117"
+      "ref": "docker.io/paasup/kyverno:v1.19.0-security-hardened-20261201",
+      "tag": "v1.19.0-security-hardened-20261201"
     },
     "kyverno-cli": {
-      "digest": "sha256:16b311a985a834250672446cc94788273cd9d9423245db8973ee40b66bd14b4f",
+      "digest": "sha256:0105aa05b5e4364bc30ea9eef3026693d8a0698638420b8ec2d2dbecfed110ea",
       "gate": "pass",
-      "ref": "docker.io/paasup/kyverno-cli:v1.19.0-security-hardened-20261117",
-      "tag": "v1.19.0-security-hardened-20261117"
+      "ref": "docker.io/paasup/kyverno-cli:v1.19.0-security-hardened-20261201",
+      "tag": "v1.19.0-security-hardened-20261201"
     },
     "kyvernopre": {
-      "digest": "sha256:00063f1d85435764c485c3325a72ca6b0e5d1c56709e328db3372941d453c27d",
+      "digest": "sha256:1388697df70b82a303c2058c7528ddfd6ae1172a5aad4e589875b12a78e253c1",
       "gate": "pass",
-      "ref": "docker.io/paasup/kyvernopre:v1.19.0-security-hardened-20261117",
-      "tag": "v1.19.0-security-hardened-20261117"
+      "ref": "docker.io/paasup/kyvernopre:v1.19.0-security-hardened-20261201",
+      "tag": "v1.19.0-security-hardened-20261201"
     },
     "readiness-checker": {
-      "digest": "sha256:a32182af6336c50c7a76e074df2eeb6d0e6f245d587df61485b5b8752c814df7",
+      "digest": "sha256:56238e5a0537e198a63cf63828c87879b9e843f9f95fceef521b78c144c8aef9",
       "gate": "pass",
-      "ref": "docker.io/paasup/readiness-checker:v1.19.0-security-hardened-20261117",
-      "tag": "v1.19.0-security-hardened-20261117"
+      "ref": "docker.io/paasup/readiness-checker:v1.19.0-security-hardened-20261201",
+      "tag": "v1.19.0-security-hardened-20261201"
     },
     "reports-controller": {
-      "digest": "sha256:df5613d3e71027938b235af2fb3472c01f09b8a464ecc7f1a4fdb3b138fbd7ca",
+      "digest": "sha256:1563284b97432258e3a22f4fcf1ef4365925f5969cb2b0d080f5a944854e2f47",
       "gate": "pass",
-      "ref": "docker.io/paasup/reports-controller:v1.19.0-security-hardened-20261117",
-      "tag": "v1.19.0-security-hardened-20261117"
+      "ref": "docker.io/paasup/reports-controller:v1.19.0-security-hardened-20261201",
+      "tag": "v1.19.0-security-hardened-20261201"
     }
   },
   "schemaVersion": 1
