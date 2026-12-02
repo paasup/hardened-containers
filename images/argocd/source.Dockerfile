@@ -7,8 +7,8 @@
 # An ARG used in a FROM must be declared before the first FROM (global scope) — inside a stage
 # it becomes local, and later FROM image names resolve to empty
 # (docs/image-authoring/README.md).
-ARG GO_BUILDER_TAG=1.26.6-trixie
-ARG NODE_BUILDER_TAG=24.14.1
+ARG GO_BUILDER_TAG=1.27.4-trixie
+ARG NODE_BUILDER_TAG=24.17.0
 ARG RUNTIME_BASE=registry.suse.com/bci/bci-base:15.7
 
 ####################################################################################################
@@ -186,7 +186,8 @@ COPY --from=argocd-build \
 RUN chmod 0755 /usr/local/bin/gpg-wrapper.sh /usr/local/bin/git-verify-wrapper.sh /usr/local/bin/entrypoint.sh
 
 # Creates the git-lfs system configuration (/etc/gitconfig) to enable the LFS filter — same as upstream.
-RUN git lfs install --system
+# --skip-repo (added upstream in v3.6): do not fail if / is a Git repository with non-LFS hooks.
+RUN git lfs install --skip-repo --system
 
 # A backwards-compatibility symlink — same as upstream.
 RUN ln -s /usr/local/bin/entrypoint.sh /usr/local/bin/uid_entrypoint.sh
