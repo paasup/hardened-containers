@@ -19,10 +19,10 @@
       "tag": "2.1.0-security-hardened-20261201"
     },
     "argocd": {
-      "digest": "sha256:3ae1db5a1d4db3d35e032b6509473d94cfb6a622c7251cf659587567c27272d9",
+      "digest": "sha256:702b71d247a08f758dccaf8a85c3b212a918c9162896faaf82ae6bdf2b943a63",
       "gate": "pass",
-      "ref": "docker.io/paasup/argocd:3.5.4-security-hardened-20261117",
-      "tag": "3.5.4-security-hardened-20261117"
+      "ref": "docker.io/paasup/argocd:3.6.4-security-hardened-20261202",
+      "tag": "3.6.4-security-hardened-20261202"
     },
     "background-controller": {
       "digest": "sha256:adf6450b3d182a80b79216da3caa12387dd57f652d2e3257110da018e3bde6ad",
