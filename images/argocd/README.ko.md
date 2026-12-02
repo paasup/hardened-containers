@@ -43,8 +43,8 @@ argocd 본체와 함께 소스에서 다시 컴파일한다.
 | 최종 베이스 | `ubuntu` | `registry.suse.com/bci/bci-base` | 이미지들은 SUSE BCI 하나만 쓴다([docs/image-authoring/](../../docs/image-authoring/README.md) 원칙 2). `pebble` 도 함께 소멸 |
 | helm / kustomize / git-lfs | 릴리스 바이너리 다운로드 | 소스 컴파일 | 다운로드 바이너리의 Go 를 통제할 수 없다 |
 | helm 버전 | 업스트림 pin | 패치를 받는 최신 minor 의 최신 패치 | helm 은 최신 minor 에만 패치를 낸다 — 4.3.0 이후 4.2 줄은 패치가 없다. 업스트림 release-3.6 도 같은 helm 을 쓴다 |
-| git-lfs 버전 | 업스트림 pin | 보안 수정이 들어간 릴리스 | 업스트림 v3.5.4 의 3.7.1 은 3.8.1 에서만 고쳐진 HIGH 보안 권고들에 해당한다(3.7.x 백포트 없음). 아래 "스캐너가 못 보는 것" 참고 |
-| kustomize 버전 | 업스트림 pin | **동일** | 5.8.3 은 `go 1.27.0` 을 요구해 1.26 빌더로는 빌드되지 않고, 보안 수정도 없다("No functional changes"). Go 1.27 로 빌더를 옮길 때 함께 올린다 |
+| git-lfs 버전 | 업스트림 pin | **동일** | 업스트림 v3.6.4 도 3.8.1 을 쓴다. v3.5.x 가 쓰던 3.7.1 은 3.8.1 에서만 고쳐진 HIGH 보안 권고들에 해당했다(3.7.x 백포트 없음). 아래 "스캐너가 못 보는 것" 참고 |
+| kustomize 버전 | 업스트림 pin | **동일** | 5.8.3 은 `go 1.27.0` 을 요구한다. 3.5 라인(Go 1.26 빌더)에서는 5.8.1 에 머물렀고, 빌더가 Go 1.27 로 옮겨 간 3.6 부터 업스트림 pin 을 따른다 |
 | git 소스 고정 | (태그) | 커밋 SHA (`*_COMMIT`) | argocd 본체뿐 아니라 helm·kustomize·git-lfs·tini·connect 모두 태그가 가리키는 커밋으로 받는다 — BuildKit git context 가 검증한다(원칙 7) |
 | zypper 재시도 | — | refresh 부터 install 까지 트랜잭션 전체 재시도 | SLE_BCI 미러가 패키지 다운로드 중에도 끊긴다. RPM 서명 검증은 매 시도마다 그대로 |
 | `tini` · `connect-proxy` | apt 패키지 | 소스 빌드 | SLE_BCI 에 둘 다 없다. 기능을 빼지 않기 위해 빌드 |

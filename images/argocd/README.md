@@ -49,8 +49,8 @@ the base becomes SUSE BCI.
 | Final base | `ubuntu` | `registry.suse.com/bci/bci-base` | These images use SUSE BCI only ([docs/image-authoring/](../../docs/image-authoring/README.md) rule 2). `pebble` disappears along with it |
 | helm / kustomize / git-lfs | Download release binaries | Compile from source | The Go version in downloaded binaries cannot be controlled |
 | helm version | Upstream pin | Newest patch of the newest minor that is still patched | helm patches only its newest minor — the 4.2 line has had no release since 4.3.0. Upstream's release-3.6 ships the same helm |
-| git-lfs version | Upstream pin | The release carrying the security fixes | Upstream v3.5.4's 3.7.1 is affected by HIGH security advisories fixed only in 3.8.1 (no 3.7.x backport). See "What the scanner cannot see" below |
-| kustomize version | Upstream pin | **Identical** | 5.8.3 declares `go 1.27.0`, so it does not build under the 1.26 builder, and it carries no security fix ("No functional changes"). Raise it when the builder moves to Go 1.27 |
+| git-lfs version | Upstream pin | **Identical** | Upstream v3.6.4 ships 3.8.1 too. The 3.7.1 that v3.5.x shipped is affected by HIGH security advisories fixed only in 3.8.1 (no 3.7.x backport). See "What the scanner cannot see" below |
+| kustomize version | Upstream pin | **Identical** | 5.8.3 declares `go 1.27.0`. On the 3.5 line (Go 1.26 builder) we stayed on 5.8.1; from 3.6, where the builder is Go 1.27, we follow upstream's pin |
 | git source pinning | (tag) | Commit SHA (`*_COMMIT`) | Not just argocd itself — helm, kustomize, git-lfs, tini, and connect are all fetched by the commit their tag points at, verified by BuildKit's git context (rule 7) |
 | zypper retry | — | The whole transaction, refresh through install, is retried | The SLE_BCI mirror also drops during package downloads. RPM signatures are still checked on every attempt |
 | `tini` · `connect-proxy` | apt packages | Built from source | Neither exists in SLE_BCI. Built rather than dropping the functionality |
