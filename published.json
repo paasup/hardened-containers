@@ -43,10 +43,10 @@
       "tag": "1.30.1-security-hardened-20261201"
     },
     "cnpg-postgresql": {
-      "digest": "sha256:e137b28126cb73f32af361f5c058538b58f8af35394742181996bf1d12f7e0d8",
+      "digest": "sha256:62d8e84d636134b84960f54f5fbfd058187830ca489289130adaab8714f145c9",
       "gate": "pass",
-      "ref": "docker.io/paasup/cnpg-postgresql:18.7-bci15.7-hardened-20261201",
-      "tag": "18.7-bci15.7-hardened-20261201"
+      "ref": "docker.io/paasup/cnpg-postgresql:18.7-bci15.7-hardened-20261210",
+      "tag": "18.7-bci15.7-hardened-20261210"
     },
     "etcd": {
       "digest": "sha256:d7d046187b57972e7685ee364b252592ed907a2d04fb2d5f4b64644374de256d",
