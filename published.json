@@ -1,16 +1,16 @@
 {
   "images": {
     "adc": {
-      "digest": "sha256:23716094feb7221601f16bda733b9c44072b28000145660ad74615e8f22ad964",
+      "digest": "sha256:d076832db5f158eb57dd4c206b136643f1b4ed1c5ca288f4dd6a7b0f834b5a48",
       "gate": "pass",
-      "ref": "docker.io/paasup/adc:0.29.0-security-hardened-20261212",
-      "tag": "0.29.0-security-hardened-20261212"
+      "ref": "docker.io/paasup/adc:0.29.0-security-hardened-20261214",
+      "tag": "0.29.0-security-hardened-20261214"
     },
     "apisix": {
-      "digest": "sha256:66ddf083c4dd6edc96842b2ab1ec3246e4940a8f77878af3fe2a3fae223e68cb",
+      "digest": "sha256:4feb77d6fc1f93f93ae918269cea7350b26a4881c8fb53fec1f0ca07eb13ce58",
       "gate": "pass",
-      "ref": "docker.io/paasup/apisix:3.20.0-security-hardened-20261212",
-      "tag": "3.20.0-security-hardened-20261212"
+      "ref": "docker.io/paasup/apisix:3.20.0-security-hardened-20261214",
+      "tag": "3.20.0-security-hardened-20261214"
     },
     "apisix-ingress-controller": {
       "digest": "sha256:a46003c2c0199cb0e9dcec8786a70fb5f23d23bad83fcfc143f9c86b098d5bf8",
@@ -43,10 +43,10 @@
       "tag": "1.30.1-security-hardened-20261212"
     },
     "cnpg-postgresql": {
-      "digest": "sha256:62d8e84d636134b84960f54f5fbfd058187830ca489289130adaab8714f145c9",
+      "digest": "sha256:dd28a7b3dd30edd3c5a9636aef151a153c59e8ea99722a2f4d432fbe32cef4fb",
       "gate": "pass",
-      "ref": "docker.io/paasup/cnpg-postgresql:18.7-bci15.7-hardened-20261210",
-      "tag": "18.7-bci15.7-hardened-20261210"
+      "ref": "docker.io/paasup/cnpg-postgresql:18.7-bci15.7-hardened-20261214",
+      "tag": "18.7-bci15.7-hardened-20261214"
     },
     "etcd": {
       "digest": "sha256:bf013e86b091143ea3d1bbb114b80ce75077489818f43e916677e3118625f2ec",

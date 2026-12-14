@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:4e422d9a-48fb-4348-b809-de9410211800",
+  "serialNumber": "urn:uuid:ef4154eb-5dc3-4873-b9b1-b1229ffc3daa",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-10T07:13:53+00:00",
+    "timestamp": "2026-12-14T07:17:07+00:00",
     "tools": {
       "components": [
         {
@@ -20,37 +20,37 @@
       ]
     },
     "component": {
-      "bom-ref": "5646f1f5-6f90-41e3-a13b-b3a2f9941376",
+      "bom-ref": "694e33ba-b3cb-4af6-82cc-70aa59e04e0b",
       "type": "container",
       "name": "/home/runner/work/hardened-containers/hardened-containers/build-out/image.tar",
       "properties": [
         {
           "name": "aquasecurity:trivy:DiffID",
-          "value": "sha256:1b96533e5135ad50a6ee7657757ddedc19f6a06abd3d759e955be566ef916691"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:DiffID",
-          "value": "sha256:49d793c81594e8991024b7588b7087a4e771e4af572980ec2b715a37ad01e0d3"
+          "value": "sha256:62fbfd5d641b91b22ec0c2102002d4965e592895d70f7a649480f4de7557ddf9"
         },
         {
           "name": "aquasecurity:trivy:DiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:9c294eefbd08c14a67bed0a4746c9a28e4f55f85508e566d7849df45aff5d154"
         },
         {
           "name": "aquasecurity:trivy:DiffID",
-          "value": "sha256:903508107d0137ed6277a708eb7b11183471acd952d236fee1df8ebf0d6fa487"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:DiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:d648ee5d7f1affbbfd45d003ece7f1fbd26027e156c59f3da83201fa2ca8ce29"
         },
         {
           "name": "aquasecurity:trivy:DiffID",
-          "value": "sha256:e86a8ed686b5031968075cc30bdb24920a3a0f8f0b3aac738da2301fcac327ce"
+          "value": "sha256:fda8e6f2901f029237e54ff393c761d9ae39408a9b3a731185293f59560c4e40"
         },
         {
           "name": "aquasecurity:trivy:ImageID",
-          "value": "sha256:d8174143bee18252824154a3e3c6a2cb96ccf12e867b37462e6d1d2ffd17ba4f"
+          "value": "sha256:0df807149fd546dfd932d5f669d71a65d4153005265ddfd13cc4ac3d3b2afd91"
         },
         {
           "name": "aquasecurity:trivy:Labels:com.suse.bci.base.authors",
@@ -58,7 +58,7 @@
         },
         {
           "name": "aquasecurity:trivy:Labels:com.suse.bci.base.created",
-          "value": "2026-12-08T22:07:45.328696288Z"
+          "value": "2026-12-12T10:50:43.880763695Z"
         },
         {
           "name": "aquasecurity:trivy:Labels:com.suse.bci.base.description",
@@ -78,11 +78,11 @@
         },
         {
           "name": "aquasecurity:trivy:Labels:com.suse.bci.base.name",
-          "value": "15.7-5.23.84"
+          "value": "15.7-5.23.91"
         },
         {
           "name": "aquasecurity:trivy:Labels:com.suse.bci.base.reference",
-          "value": "registry.suse.com/bci/bci-base:15.7-5.23.84"
+          "value": "registry.suse.com/bci/bci-base:15.7-5.23.91"
         },
         {
           "name": "aquasecurity:trivy:Labels:com.suse.bci.base.release-stage",
@@ -114,7 +114,7 @@
         },
         {
           "name": "aquasecurity:trivy:Labels:com.suse.bci.base.version",
-          "value": "15.7-5.23.84"
+          "value": "15.7-5.23.91"
         },
         {
           "name": "aquasecurity:trivy:Labels:com.suse.eula",
@@ -154,7 +154,7 @@
         },
         {
           "name": "aquasecurity:trivy:Labels:org.opencontainers.image.created",
-          "value": "2026-12-08T22:07:45.328696288Z"
+          "value": "2026-12-12T10:50:43.880763695Z"
         },
         {
           "name": "aquasecurity:trivy:Labels:org.opencontainers.image.description",
@@ -162,7 +162,7 @@
         },
         {
           "name": "aquasecurity:trivy:Labels:org.opencontainers.image.ref.name",
-          "value": "15.7-5.23.84"
+          "value": "15.7-5.23.91"
         },
         {
           "name": "aquasecurity:trivy:Labels:org.opencontainers.image.source",
@@ -182,19 +182,19 @@
         },
         {
           "name": "aquasecurity:trivy:Labels:org.opencontainers.image.version",
-          "value": "15.7-5.23.84"
+          "value": "15.7-5.23.91"
         },
         {
           "name": "aquasecurity:trivy:Labels:org.opensuse.reference",
-          "value": "registry.suse.com/bci/bci-base:15.7-5.23.84"
+          "value": "registry.suse.com/bci/bci-base:15.7-5.23.91"
         },
         {
           "name": "aquasecurity:trivy:Reference",
-          "value": "paasup/cnpg-postgresql:18.7-bci15.7-hardened-20261210"
+          "value": "paasup/cnpg-postgresql:18.7-bci15.7-hardened-20261214"
         },
         {
           "name": "aquasecurity:trivy:RepoTag",
-          "value": "paasup/cnpg-postgresql:18.7-bci15.7-hardened-20261210"
+          "value": "paasup/cnpg-postgresql:18.7-bci15.7-hardened-20261214"
         },
         {
           "name": "aquasecurity:trivy:SchemaVersion",
@@ -202,14 +202,14 @@
         },
         {
           "name": "aquasecurity:trivy:Size",
-          "value": "684040192"
+          "value": "665325056"
         }
       ]
     }
   },
   "components": [
     {
-      "bom-ref": "76ee2046-fb32-490d-9040-57f1d51c58c8",
+      "bom-ref": "40b639f8-d9fe-43cb-9818-325c4361aaff",
       "type": "operating-system",
       "name": "sles",
       "version": "15.7",
@@ -249,11 +249,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -302,11 +302,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -355,11 +355,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -408,11 +408,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -461,11 +461,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -514,11 +514,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -567,11 +567,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -596,17 +596,17 @@
       ]
     },
     {
-      "bom-ref": "pkg:rpm/suse/container-suseconnect@2.6.0-150700.4.103.2?arch=x86_64&distro=sles-15.7",
+      "bom-ref": "pkg:rpm/suse/container-suseconnect@2.6.0-150700.4.103.3?arch=x86_64&distro=sles-15.7",
       "type": "library",
       "supplier": {
         "name": "SUSE LLC <https://www.suse.com/>"
       },
       "name": "container-suseconnect",
-      "version": "2.6.0-150700.4.103.2",
+      "version": "2.6.0-150700.4.103.3",
       "hashes": [
         {
           "alg": "MD5",
-          "content": "c4b05e368ff2a3cb58459dc44d0c0af3"
+          "content": "698c8b88e65b90362a6f697cce74cfd2"
         }
       ],
       "licenses": [
@@ -616,19 +616,19 @@
           }
         }
       ],
-      "purl": "pkg:rpm/suse/container-suseconnect@2.6.0-150700.4.103.2?arch=x86_64&distro=sles-15.7",
+      "purl": "pkg:rpm/suse/container-suseconnect@2.6.0-150700.4.103.3?arch=x86_64&distro=sles-15.7",
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
-          "value": "container-suseconnect@2.6.0-150700.4.103.2.x86_64"
+          "value": "container-suseconnect@2.6.0-150700.4.103.3.x86_64"
         },
         {
           "name": "aquasecurity:trivy:PkgType",
@@ -640,7 +640,7 @@
         },
         {
           "name": "aquasecurity:trivy:SrcRelease",
-          "value": "150700.4.103.2"
+          "value": "150700.4.103.3"
         },
         {
           "name": "aquasecurity:trivy:SrcVersion",
@@ -673,11 +673,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -726,11 +726,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -779,11 +779,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -832,11 +832,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -885,11 +885,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -938,11 +938,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -989,11 +989,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1040,11 +1040,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1093,11 +1093,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1146,11 +1146,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1199,11 +1199,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1252,11 +1252,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1281,17 +1281,17 @@
       ]
     },
     {
-      "bom-ref": "pkg:rpm/suse/glibc-locale-base@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+      "bom-ref": "pkg:rpm/suse/glibc-locale-base@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
       "type": "library",
       "supplier": {
         "name": "SUSE LLC <https://www.suse.com/>"
       },
       "name": "glibc-locale-base",
-      "version": "2.38-150600.14.61.1",
+      "version": "2.38-150600.14.64.1",
       "hashes": [
         {
           "alg": "MD5",
-          "content": "f90138f626f85e35b5a512644e6e2b84"
+          "content": "301cd6973f7d00c28a8ffe2f29139dec"
         }
       ],
       "licenses": [
@@ -1299,19 +1299,19 @@
           "expression": "GPL-2.0-or-later AND MIT AND LGPL-2.1-or-later"
         }
       ],
-      "purl": "pkg:rpm/suse/glibc-locale-base@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+      "purl": "pkg:rpm/suse/glibc-locale-base@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:e86a8ed686b5031968075cc30bdb24920a3a0f8f0b3aac738da2301fcac327ce"
+          "value": "sha256:d648ee5d7f1affbbfd45d003ece7f1fbd26027e156c59f3da83201fa2ca8ce29"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:78abd80ef327c055d938ac0471a064021031ab0954f2d848ed0617bcca5448bb"
+          "value": "sha256:a9ac5fafb7372a0c54ddda4302d443ff79d6654430bdbd90f620f5a54a065c43"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
-          "value": "glibc-locale-base@2.38-150600.14.61.1.x86_64"
+          "value": "glibc-locale-base@2.38-150600.14.64.1.x86_64"
         },
         {
           "name": "aquasecurity:trivy:PkgType",
@@ -1323,7 +1323,7 @@
         },
         {
           "name": "aquasecurity:trivy:SrcRelease",
-          "value": "150600.14.61.1"
+          "value": "150600.14.64.1"
         },
         {
           "name": "aquasecurity:trivy:SrcVersion",
@@ -1332,17 +1332,17 @@
       ]
     },
     {
-      "bom-ref": "pkg:rpm/suse/glibc-locale@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+      "bom-ref": "pkg:rpm/suse/glibc-locale@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
       "type": "library",
       "supplier": {
         "name": "SUSE LLC <https://www.suse.com/>"
       },
       "name": "glibc-locale",
-      "version": "2.38-150600.14.61.1",
+      "version": "2.38-150600.14.64.1",
       "hashes": [
         {
           "alg": "MD5",
-          "content": "e76b17434bdbba069b175be935084c8a"
+          "content": "e0b53b6da4194f643f2b8f443a53a3c3"
         }
       ],
       "licenses": [
@@ -1350,19 +1350,19 @@
           "expression": "GPL-2.0-or-later AND MIT AND LGPL-2.1-or-later"
         }
       ],
-      "purl": "pkg:rpm/suse/glibc-locale@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+      "purl": "pkg:rpm/suse/glibc-locale@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:e86a8ed686b5031968075cc30bdb24920a3a0f8f0b3aac738da2301fcac327ce"
+          "value": "sha256:d648ee5d7f1affbbfd45d003ece7f1fbd26027e156c59f3da83201fa2ca8ce29"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:78abd80ef327c055d938ac0471a064021031ab0954f2d848ed0617bcca5448bb"
+          "value": "sha256:a9ac5fafb7372a0c54ddda4302d443ff79d6654430bdbd90f620f5a54a065c43"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
-          "value": "glibc-locale@2.38-150600.14.61.1.x86_64"
+          "value": "glibc-locale@2.38-150600.14.64.1.x86_64"
         },
         {
           "name": "aquasecurity:trivy:PkgType",
@@ -1374,7 +1374,7 @@
         },
         {
           "name": "aquasecurity:trivy:SrcRelease",
-          "value": "150600.14.61.1"
+          "value": "150600.14.64.1"
         },
         {
           "name": "aquasecurity:trivy:SrcVersion",
@@ -1383,17 +1383,17 @@
       ]
     },
     {
-      "bom-ref": "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+      "bom-ref": "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
       "type": "library",
       "supplier": {
         "name": "SUSE LLC <https://www.suse.com/>"
       },
       "name": "glibc",
-      "version": "2.38-150600.14.61.1",
+      "version": "2.38-150600.14.64.1",
       "hashes": [
         {
           "alg": "MD5",
-          "content": "edf847d78969d569b6e0ac9b161759be"
+          "content": "35d5ed25288433453552514121a5afc9"
         }
       ],
       "licenses": [
@@ -1401,19 +1401,19 @@
           "expression": "GPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL-2.1-or-later WITH GCC-exception-2.0"
         }
       ],
-      "purl": "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+      "purl": "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
-          "value": "glibc@2.38-150600.14.61.1.x86_64"
+          "value": "glibc@2.38-150600.14.64.1.x86_64"
         },
         {
           "name": "aquasecurity:trivy:PkgType",
@@ -1425,7 +1425,7 @@
         },
         {
           "name": "aquasecurity:trivy:SrcRelease",
-          "value": "150600.14.61.1"
+          "value": "150600.14.64.1"
         },
         {
           "name": "aquasecurity:trivy:SrcVersion",
@@ -1449,11 +1449,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1481,11 +1481,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1513,11 +1513,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1545,11 +1545,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1577,11 +1577,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1609,11 +1609,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1641,11 +1641,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1682,11 +1682,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1735,11 +1735,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1788,11 +1788,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1841,11 +1841,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1894,11 +1894,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1947,11 +1947,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -1998,11 +1998,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2049,11 +2049,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2102,11 +2102,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2153,11 +2153,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2204,11 +2204,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2257,11 +2257,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2310,11 +2310,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2363,11 +2363,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2416,11 +2416,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2469,11 +2469,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2522,11 +2522,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2575,11 +2575,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2628,11 +2628,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2681,11 +2681,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2732,11 +2732,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2785,11 +2785,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2838,11 +2838,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2891,11 +2891,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2944,11 +2944,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -2995,11 +2995,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3046,11 +3046,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3099,11 +3099,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3150,11 +3150,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3203,11 +3203,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3256,11 +3256,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3309,11 +3309,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3362,11 +3362,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3413,11 +3413,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:903508107d0137ed6277a708eb7b11183471acd952d236fee1df8ebf0d6fa487"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:4e1953f846ee44cfda3db88c5c8ec6088e98fe0cb702cb281b70d4683c3c2861"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3464,11 +3464,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3517,11 +3517,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3570,11 +3570,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3621,11 +3621,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3672,11 +3672,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3701,17 +3701,17 @@
       ]
     },
     {
-      "bom-ref": "pkg:rpm/suse/libgpgme11@1.23.0-150600.3.5.1?arch=x86_64&distro=sles-15.7",
+      "bom-ref": "pkg:rpm/suse/libgpgme11@1.23.0-150600.3.8.1?arch=x86_64&distro=sles-15.7",
       "type": "library",
       "supplier": {
         "name": "SUSE LLC <https://www.suse.com/>"
       },
       "name": "libgpgme11",
-      "version": "1.23.0-150600.3.5.1",
+      "version": "1.23.0-150600.3.8.1",
       "hashes": [
         {
           "alg": "MD5",
-          "content": "6cfc5cbc140ef284e6780a3532b35d86"
+          "content": "09ec5f5f13a2341746ff4672a18b5de2"
         }
       ],
       "licenses": [
@@ -3719,19 +3719,19 @@
           "expression": "GPL-3.0-or-later AND LGPL-2.1-or-later"
         }
       ],
-      "purl": "pkg:rpm/suse/libgpgme11@1.23.0-150600.3.5.1?arch=x86_64&distro=sles-15.7",
+      "purl": "pkg:rpm/suse/libgpgme11@1.23.0-150600.3.8.1?arch=x86_64&distro=sles-15.7",
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
-          "value": "libgpgme11@1.23.0-150600.3.5.1.x86_64"
+          "value": "libgpgme11@1.23.0-150600.3.8.1.x86_64"
         },
         {
           "name": "aquasecurity:trivy:PkgType",
@@ -3743,7 +3743,7 @@
         },
         {
           "name": "aquasecurity:trivy:SrcRelease",
-          "value": "150600.3.5.1"
+          "value": "150600.3.8.1"
         },
         {
           "name": "aquasecurity:trivy:SrcVersion",
@@ -3776,11 +3776,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3829,11 +3829,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3880,11 +3880,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3931,11 +3931,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -3982,11 +3982,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4035,11 +4035,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4088,11 +4088,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4139,11 +4139,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4192,11 +4192,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4245,11 +4245,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4298,11 +4298,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4351,11 +4351,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4404,11 +4404,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4457,11 +4457,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4510,11 +4510,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4563,11 +4563,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4616,11 +4616,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4669,11 +4669,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4722,11 +4722,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4775,11 +4775,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4828,11 +4828,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4881,11 +4881,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4934,11 +4934,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -4987,11 +4987,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -5040,11 +5040,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -5093,11 +5093,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -5144,11 +5144,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -5197,11 +5197,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -5250,11 +5250,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -5303,11 +5303,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -5356,11 +5356,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -5409,11 +5409,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -5462,11 +5462,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -5515,11 +5515,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -5568,11 +5568,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -5621,11 +5621,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -5674,11 +5674,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -5703,17 +5703,17 @@
       ]
     },
     {
-      "bom-ref": "pkg:rpm/suse/libsolv-tools-base@0.7.40-150700.11.13.1?arch=x86_64&distro=sles-15.7",
+      "bom-ref": "pkg:rpm/suse/libsolv-tools-base@0.7.41-150700.11.16.1?arch=x86_64&distro=sles-15.7",
       "type": "library",
       "supplier": {
         "name": "SUSE LLC <https://www.suse.com/>"
       },
       "name": "libsolv-tools-base",
-      "version": "0.7.40-150700.11.13.1",
+      "version": "0.7.41-150700.11.16.1",
       "hashes": [
         {
           "alg": "MD5",
-          "content": "7ac20dd9b75962a60e1684cfb7aefda6"
+          "content": "7bebf3bb61e1f30b9bb2d343916844ee"
         }
       ],
       "licenses": [
@@ -5723,19 +5723,19 @@
           }
         }
       ],
-      "purl": "pkg:rpm/suse/libsolv-tools-base@0.7.40-150700.11.13.1?arch=x86_64&distro=sles-15.7",
+      "purl": "pkg:rpm/suse/libsolv-tools-base@0.7.41-150700.11.16.1?arch=x86_64&distro=sles-15.7",
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
-          "value": "libsolv-tools-base@0.7.40-150700.11.13.1.x86_64"
+          "value": "libsolv-tools-base@0.7.41-150700.11.16.1.x86_64"
         },
         {
           "name": "aquasecurity:trivy:PkgType",
@@ -5747,26 +5747,26 @@
         },
         {
           "name": "aquasecurity:trivy:SrcRelease",
-          "value": "150700.11.13.1"
+          "value": "150700.11.16.1"
         },
         {
           "name": "aquasecurity:trivy:SrcVersion",
-          "value": "0.7.40"
+          "value": "0.7.41"
         }
       ]
     },
     {
-      "bom-ref": "pkg:rpm/suse/libsqlite3-0@3.53.2-150000.3.42.1?arch=x86_64&distro=sles-15.7",
+      "bom-ref": "pkg:rpm/suse/libsqlite3-0@3.54.1-150000.3.47.1?arch=x86_64&distro=sles-15.7",
       "type": "library",
       "supplier": {
         "name": "SUSE LLC <https://www.suse.com/>"
       },
       "name": "libsqlite3-0",
-      "version": "3.53.2-150000.3.42.1",
+      "version": "3.54.1-150000.3.47.1",
       "hashes": [
         {
           "alg": "MD5",
-          "content": "c873ceede5683d3130aedcad37814c6a"
+          "content": "9c68d399c221a9b24ed6553ae42ff482"
         }
       ],
       "licenses": [
@@ -5776,19 +5776,19 @@
           }
         }
       ],
-      "purl": "pkg:rpm/suse/libsqlite3-0@3.53.2-150000.3.42.1?arch=x86_64&distro=sles-15.7",
+      "purl": "pkg:rpm/suse/libsqlite3-0@3.54.1-150000.3.47.1?arch=x86_64&distro=sles-15.7",
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
-          "value": "libsqlite3-0@3.53.2-150000.3.42.1.x86_64"
+          "value": "libsqlite3-0@3.54.1-150000.3.47.1.x86_64"
         },
         {
           "name": "aquasecurity:trivy:PkgType",
@@ -5800,11 +5800,11 @@
         },
         {
           "name": "aquasecurity:trivy:SrcRelease",
-          "value": "150000.3.42.1"
+          "value": "150000.3.47.1"
         },
         {
           "name": "aquasecurity:trivy:SrcVersion",
-          "value": "3.53.2"
+          "value": "3.54.1"
         }
       ]
     },
@@ -5833,11 +5833,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -5886,11 +5886,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -5937,11 +5937,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:903508107d0137ed6277a708eb7b11183471acd952d236fee1df8ebf0d6fa487"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:4e1953f846ee44cfda3db88c5c8ec6088e98fe0cb702cb281b70d4683c3c2861"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -5988,11 +5988,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6041,11 +6041,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6092,11 +6092,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6143,11 +6143,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6196,11 +6196,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6249,11 +6249,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6302,11 +6302,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:903508107d0137ed6277a708eb7b11183471acd952d236fee1df8ebf0d6fa487"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:4e1953f846ee44cfda3db88c5c8ec6088e98fe0cb702cb281b70d4683c3c2861"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6353,11 +6353,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6404,11 +6404,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6455,11 +6455,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6508,11 +6508,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6561,11 +6561,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6614,11 +6614,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6667,11 +6667,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6720,11 +6720,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:903508107d0137ed6277a708eb7b11183471acd952d236fee1df8ebf0d6fa487"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:4e1953f846ee44cfda3db88c5c8ec6088e98fe0cb702cb281b70d4683c3c2861"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6773,11 +6773,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6826,11 +6826,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6879,11 +6879,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6930,11 +6930,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -6983,11 +6983,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7034,11 +7034,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7063,17 +7063,17 @@
       ]
     },
     {
-      "bom-ref": "pkg:rpm/suse/libzypp@17.38.16-150700.6.19.1?arch=x86_64&distro=sles-15.7",
+      "bom-ref": "pkg:rpm/suse/libzypp@17.38.17-150700.6.22.1?arch=x86_64&distro=sles-15.7",
       "type": "library",
       "supplier": {
         "name": "SUSE LLC <https://www.suse.com/>"
       },
       "name": "libzypp",
-      "version": "17.38.16-150700.6.19.1",
+      "version": "17.38.17-150700.6.22.1",
       "hashes": [
         {
           "alg": "MD5",
-          "content": "acae34db53a1f3550de1c58074450984"
+          "content": "432b25c19d9e24154c1a695ba5ddb1fe"
         }
       ],
       "licenses": [
@@ -7083,19 +7083,19 @@
           }
         }
       ],
-      "purl": "pkg:rpm/suse/libzypp@17.38.16-150700.6.19.1?arch=x86_64&distro=sles-15.7",
+      "purl": "pkg:rpm/suse/libzypp@17.38.17-150700.6.22.1?arch=x86_64&distro=sles-15.7",
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
-          "value": "libzypp@17.38.16-150700.6.19.1.x86_64"
+          "value": "libzypp@17.38.17-150700.6.22.1.x86_64"
         },
         {
           "name": "aquasecurity:trivy:PkgType",
@@ -7107,11 +7107,11 @@
         },
         {
           "name": "aquasecurity:trivy:SrcRelease",
-          "value": "150700.6.19.1"
+          "value": "150700.6.22.1"
         },
         {
           "name": "aquasecurity:trivy:SrcVersion",
-          "value": "17.38.16"
+          "value": "17.38.17"
         }
       ]
     },
@@ -7138,11 +7138,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7191,11 +7191,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7244,11 +7244,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7297,11 +7297,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7350,11 +7350,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7403,11 +7403,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7456,11 +7456,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7509,11 +7509,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7560,11 +7560,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7613,11 +7613,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7666,11 +7666,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7717,11 +7717,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7768,11 +7768,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7821,11 +7821,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7874,11 +7874,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:e86a8ed686b5031968075cc30bdb24920a3a0f8f0b3aac738da2301fcac327ce"
+          "value": "sha256:d648ee5d7f1affbbfd45d003ece7f1fbd26027e156c59f3da83201fa2ca8ce29"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:78abd80ef327c055d938ac0471a064021031ab0954f2d848ed0617bcca5448bb"
+          "value": "sha256:a9ac5fafb7372a0c54ddda4302d443ff79d6654430bdbd90f620f5a54a065c43"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7927,11 +7927,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:e86a8ed686b5031968075cc30bdb24920a3a0f8f0b3aac738da2301fcac327ce"
+          "value": "sha256:d648ee5d7f1affbbfd45d003ece7f1fbd26027e156c59f3da83201fa2ca8ce29"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:78abd80ef327c055d938ac0471a064021031ab0954f2d848ed0617bcca5448bb"
+          "value": "sha256:a9ac5fafb7372a0c54ddda4302d443ff79d6654430bdbd90f620f5a54a065c43"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -7980,11 +7980,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8033,11 +8033,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8086,11 +8086,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8139,11 +8139,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8192,11 +8192,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8245,11 +8245,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8298,11 +8298,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8351,11 +8351,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8404,11 +8404,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8457,11 +8457,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8508,11 +8508,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8561,11 +8561,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8614,11 +8614,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8667,11 +8667,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8720,11 +8720,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8773,11 +8773,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8826,11 +8826,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8879,11 +8879,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8932,11 +8932,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -8985,11 +8985,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -9038,11 +9038,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -9091,11 +9091,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -9144,11 +9144,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -9197,11 +9197,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -9250,11 +9250,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -9303,11 +9303,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -9356,11 +9356,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -9409,11 +9409,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -9462,11 +9462,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -9515,11 +9515,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:835ce4b93b56d6f0d53a886e6c7d2381e06fb8485648f91973232af1e8a7072e"
+          "value": "sha256:2b0edf329a82e05fb51a8bc2f8454a9d636022fad461da14ca88b7e4407c7021"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:0f7cbc8b8d5c6a021cd57ef2518b130c93ee3475e692c29b132736ceae43321e"
+          "value": "sha256:0d5865493ef40bcf454302ee7cb088717341f7f2ee9d5af6995ed91eef948cee"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -9568,11 +9568,11 @@
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
@@ -9597,17 +9597,17 @@
       ]
     },
     {
-      "bom-ref": "pkg:rpm/suse/zypper@1.14.101-150700.13.12.1?arch=x86_64&distro=sles-15.7",
+      "bom-ref": "pkg:rpm/suse/zypper@1.14.102-150700.13.15.1?arch=x86_64&distro=sles-15.7",
       "type": "library",
       "supplier": {
         "name": "SUSE LLC <https://www.suse.com/>"
       },
       "name": "zypper",
-      "version": "1.14.101-150700.13.12.1",
+      "version": "1.14.102-150700.13.15.1",
       "hashes": [
         {
           "alg": "MD5",
-          "content": "f6fd1146fcb62da16cf175acdc94a67e"
+          "content": "ac0c237e1bca363575d023c16f235731"
         }
       ],
       "licenses": [
@@ -9617,19 +9617,19 @@
           }
         }
       ],
-      "purl": "pkg:rpm/suse/zypper@1.14.101-150700.13.12.1?arch=x86_64&distro=sles-15.7",
+      "purl": "pkg:rpm/suse/zypper@1.14.102-150700.13.15.1?arch=x86_64&distro=sles-15.7",
       "properties": [
         {
           "name": "aquasecurity:trivy:LayerDiffID",
-          "value": "sha256:c69c017818c49752a8235185e3bcab07c79fe74cca56df8708d64f971a849580"
+          "value": "sha256:a8af597c84539dece0775442153209391d08777cdb6ee3457d2cc63c25b144a8"
         },
         {
           "name": "aquasecurity:trivy:LayerDigest",
-          "value": "sha256:43d22b3fa47114586e0d5f8563d71d3ed28f95f3edeb56d991cfa84185be77cf"
+          "value": "sha256:ce1e8e4be04f35636d2399e2eb8d2ae6323319dc212e9a7186292624b18c8394"
         },
         {
           "name": "aquasecurity:trivy:PkgID",
-          "value": "zypper@1.14.101-150700.13.12.1.x86_64"
+          "value": "zypper@1.14.102-150700.13.15.1.x86_64"
         },
         {
           "name": "aquasecurity:trivy:PkgType",
@@ -9641,30 +9641,24 @@
         },
         {
           "name": "aquasecurity:trivy:SrcRelease",
-          "value": "150700.13.12.1"
+          "value": "150700.13.15.1"
         },
         {
           "name": "aquasecurity:trivy:SrcVersion",
-          "value": "1.14.101"
+          "value": "1.14.102"
         }
       ]
     }
   ],
   "dependencies": [
     {
-      "ref": "5646f1f5-6f90-41e3-a13b-b3a2f9941376",
-      "dependsOn": [
-        "76ee2046-fb32-490d-9040-57f1d51c58c8"
-      ]
-    },
-    {
-      "ref": "76ee2046-fb32-490d-9040-57f1d51c58c8",
+      "ref": "40b639f8-d9fe-43cb-9818-325c4361aaff",
       "dependsOn": [
         "pkg:rpm/suse/bash-sh@4.4-150400.27.13.3?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/ca-certificates-mozilla@2.92-150200.50.2?arch=noarch&distro=sles-15.7",
-        "pkg:rpm/suse/container-suseconnect@2.6.0-150700.4.103.2?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/container-suseconnect@2.6.0-150700.4.103.3?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/curl@8.22.0-150700.7.33.1?arch=x86_64&distro=sles-15.7",
-        "pkg:rpm/suse/glibc-locale@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc-locale@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/gpg-pubkey@09d9ea69-68595a8c?arch=None&distro=sles-15.7",
         "pkg:rpm/suse/gpg-pubkey@39db7c82-66c5d91a?arch=None&distro=sles-15.7",
         "pkg:rpm/suse/gpg-pubkey@3fa1d6ce-67c856ee?arch=None&distro=sles-15.7",
@@ -9688,7 +9682,13 @@
         "pkg:rpm/suse/sle-module-server-applications-release@15.7-150700.28.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/system-user-nobody@20170617-150400.24.2.1?arch=noarch&distro=sles-15.7",
         "pkg:rpm/suse/tar@1.34-150000.3.45.1?arch=x86_64&distro=sles-15.7",
-        "pkg:rpm/suse/zypper@1.14.101-150700.13.12.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/zypper@1.14.102-150700.13.15.1?arch=x86_64&distro=sles-15.7"
+      ]
+    },
+    {
+      "ref": "694e33ba-b3cb-4af6-82cc-70aa59e04e0b",
+      "dependsOn": [
+        "40b639f8-d9fe-43cb-9818-325c4361aaff"
       ]
     },
     {
@@ -9697,7 +9697,7 @@
         "pkg:rpm/suse/cpio@2.13-150400.3.10.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/filesystem@15.0-11.8.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/fillup@1.42-2.18?arch=x86_64&distro=sles-15.7",
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/sles-release@15.7-150700.67.6.1?arch=x86_64&distro=sles-15.7"
       ]
     },
@@ -9710,7 +9710,7 @@
     {
       "ref": "pkg:rpm/suse/bash@4.4-150400.27.13.3?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libreadline7@7.0-150400.27.13.3?arch=x86_64&distro=sles-15.7"
       ]
     },
@@ -9739,16 +9739,16 @@
       ]
     },
     {
-      "ref": "pkg:rpm/suse/container-suseconnect@2.6.0-150700.4.103.2?arch=x86_64&distro=sles-15.7",
+      "ref": "pkg:rpm/suse/container-suseconnect@2.6.0-150700.4.103.3?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
-        "pkg:rpm/suse/libzypp@17.38.16-150700.6.19.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/libzypp@17.38.17-150700.6.22.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/coreutils@8.32-150400.9.12.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libacl1@2.4.0-150000.4.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libattr1@2.6.0-150000.4.3.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libcap2@2.63-150400.3.6.1?arch=x86_64&distro=sles-15.7",
@@ -9759,7 +9759,7 @@
     {
       "ref": "pkg:rpm/suse/cpio@2.13-150400.3.10.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
@@ -9770,7 +9770,7 @@
       "ref": "pkg:rpm/suse/cracklib@2.9.11-150600.1.90?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
         "pkg:rpm/suse/cracklib-dict-small@2.9.11-150600.1.90?arch=x86_64&distro=sles-15.7",
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libcrack2@2.9.11-150600.1.90?arch=x86_64&distro=sles-15.7"
       ]
     },
@@ -9781,7 +9781,7 @@
     {
       "ref": "pkg:rpm/suse/curl@8.22.0-150700.7.33.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libcurl4@8.22.0-150700.7.33.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libz1@1.2.13-150500.4.6.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -9789,7 +9789,7 @@
     {
       "ref": "pkg:rpm/suse/dbus-1@1.12.2-150400.18.8.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libaudit1@3.0.6-150400.4.16.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libcap-ng0@0.7.9-4.37?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libdbus-1-3@1.12.2-150400.18.8.1?arch=x86_64&distro=sles-15.7",
@@ -9804,7 +9804,7 @@
     {
       "ref": "pkg:rpm/suse/diffutils@3.6-4.3.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/info@6.5-4.17?arch=x86_64&distro=sles-15.7"
       ]
     },
@@ -9821,30 +9821,30 @@
     {
       "ref": "pkg:rpm/suse/fillup@1.42-2.18?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/findutils@4.10.0-150700.2.6?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libselinux1@3.5-150600.3.3.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
-      "ref": "pkg:rpm/suse/glibc-locale-base@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+      "ref": "pkg:rpm/suse/glibc-locale-base@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
-      "ref": "pkg:rpm/suse/glibc-locale@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+      "ref": "pkg:rpm/suse/glibc-locale@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc-locale-base@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc-locale-base@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
-      "ref": "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+      "ref": "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
         "pkg:rpm/suse/filesystem@15.0-11.8.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -9880,7 +9880,7 @@
     {
       "ref": "pkg:rpm/suse/gpg2@2.4.4-150600.3.18.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libassuan0@2.5.5-150000.4.7.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libbz2-1@1.0.8-150400.3.4.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgcrypt20@1.11.0-150700.5.10.1?arch=x86_64&distro=sles-15.7",
@@ -9888,7 +9888,7 @@
         "pkg:rpm/suse/libksba8@1.6.4-150600.1.2?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libnpth0@1.5-2.11?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libreadline7@7.0-150400.27.13.3?arch=x86_64&distro=sles-15.7",
-        "pkg:rpm/suse/libsqlite3-0@3.53.2-150000.3.42.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/libsqlite3-0@3.54.1-150000.3.47.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libusb-1_0-0@1.0.24-150400.3.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libz1@1.2.13-150500.4.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/pinentry@1.1.0-4.3.1?arch=x86_64&distro=sles-15.7"
@@ -9897,7 +9897,7 @@
     {
       "ref": "pkg:rpm/suse/grep@3.11-150700.1.8?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/info@6.5-4.17?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libpcre2-8-0@10.42-150600.3.6.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -9905,14 +9905,14 @@
     {
       "ref": "pkg:rpm/suse/gzip@1.10-150200.16.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/info@6.5-4.17?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/info@6.5-4.17?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libncurses6@6.1-150000.5.33.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libzio1@1.06-2.20?arch=x86_64&distro=sles-15.7"
       ]
@@ -9923,7 +9923,7 @@
         "pkg:rpm/suse/coreutils@8.32-150400.9.12.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/diffutils@3.6-4.3.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/fillup@1.42-2.18?arch=x86_64&distro=sles-15.7",
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/grep@3.11-150700.1.8?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/pam@1.3.0-150000.6.89.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -9932,7 +9932,7 @@
       "ref": "pkg:rpm/suse/krb5@1.20.1-150600.11.26.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
         "pkg:rpm/suse/crypto-policies@20250714.cd6043a-150700.6.7.1?arch=noarch&distro=sles-15.7",
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libcom_err2@1.47.0-150600.4.6.2?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libkeyutils1@1.6.3-5.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libopenssl3@3.5.0-150700.5.56.1?arch=x86_64&distro=sles-15.7",
@@ -9943,44 +9943,44 @@
     {
       "ref": "pkg:rpm/suse/kubic-locale-archive@2.38-150600.18.3?arch=noarch&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libacl1@2.4.0-150000.4.6.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libapparmor1@3.1.7-150600.5.15.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libassuan0@2.5.5-150000.4.7.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgpg-error0@1.50-150700.1.8?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libattr1@2.6.0-150000.4.3.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libaudit1@3.0.6-150400.4.16.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libaugeas0@1.14.1-150600.3.3.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libfa1@1.14.1-150600.3.3.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libxml2-2@2.12.10-150700.4.19.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -9988,7 +9988,7 @@
     {
       "ref": "pkg:rpm/suse/libblkid1@2.40.4-150700.4.21.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libeconf0@0.5.2-150400.3.6.1?arch=x86_64&distro=sles-15.7"
       ]
     },
@@ -9996,7 +9996,7 @@
       "ref": "pkg:rpm/suse/libboost_system1_66_0@1.66.0-150200.12.7.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
         "pkg:rpm/suse/boost-license1_66_0@1.66.0-150200.12.7.1?arch=noarch&distro=sles-15.7",
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgcc_s1@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libstdc%2B%2B6@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -10005,7 +10005,7 @@
       "ref": "pkg:rpm/suse/libboost_thread1_66_0@1.66.0-150200.12.7.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
         "pkg:rpm/suse/boost-license1_66_0@1.66.0-150200.12.7.1?arch=noarch&distro=sles-15.7",
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libboost_system1_66_0@1.66.0-150200.12.7.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgcc_s1@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libstdc%2B%2B6@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7"
@@ -10014,58 +10014,58 @@
     {
       "ref": "pkg:rpm/suse/libbrotlicommon1@1.0.7-150200.3.8.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libbrotlidec1@1.0.7-150200.3.8.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libbrotlicommon1@1.0.7-150200.3.8.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libbz2-1@1.0.8-150400.3.4.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libcap-ng0@0.7.9-4.37?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libcap2@2.63-150400.3.6.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libcom_err2@1.47.0-150600.4.6.2?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libcrack2@2.9.11-150600.1.90?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
         "pkg:rpm/suse/cracklib@2.9.11-150600.1.90?arch=x86_64&distro=sles-15.7",
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libz1@1.2.13-150500.4.6.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libcrypt1@4.4.15-150300.4.7.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libcurl4@8.22.0-150700.7.33.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/krb5@1.20.1-150600.11.26.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libbrotlidec1@1.0.7-150200.3.8.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libidn2-0@2.2.0-3.6.1?arch=x86_64&distro=sles-15.7",
@@ -10081,14 +10081,14 @@
     {
       "ref": "pkg:rpm/suse/libdbus-1-3@1.12.2-150400.18.8.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libsystemd0@254.27-150600.4.74.3?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libdw1@0.185-150400.5.8.3?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libbz2-1@1.0.8-150400.3.4.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libelf1@0.185-150400.5.8.3?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/liblzma5@5.4.1-150600.3.6.1?arch=x86_64&distro=sles-15.7",
@@ -10099,32 +10099,32 @@
     {
       "ref": "pkg:rpm/suse/libeconf0@0.5.2-150400.3.6.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libelf1@0.185-150400.5.8.3?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libz1@1.2.13-150500.4.6.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libexpat1@2.10.0-150700.3.21.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libfa1@1.14.1-150600.3.3.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libfdisk1@2.40.4-150700.4.21.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libblkid1@2.40.4-150700.4.21.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libuuid1@2.40.4-150700.4.21.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -10132,19 +10132,19 @@
     {
       "ref": "pkg:rpm/suse/libffi7@3.2.1.git259-10.8?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libgcc_s1@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libgcrypt20@1.11.0-150700.5.10.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgpg-error0@1.50-150700.1.8?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libjitterentropy3@3.4.1-150000.1.12.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -10152,32 +10152,32 @@
     {
       "ref": "pkg:rpm/suse/libgdbm4@1.12-1.418?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libglib-2_0-0@2.78.6-150600.4.41.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libpcre2-8-0@10.42-150600.3.6.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libgmp10@6.1.2-4.9.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libgpg-error0@1.50-150700.1.8?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
-      "ref": "pkg:rpm/suse/libgpgme11@1.23.0-150600.3.5.1?arch=x86_64&distro=sles-15.7",
+      "ref": "pkg:rpm/suse/libgpgme11@1.23.0-150600.3.8.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/gpg2@2.4.4-150600.3.18.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libassuan0@2.5.5-150000.4.7.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgpg-error0@1.50-150700.1.8?arch=x86_64&distro=sles-15.7"
@@ -10190,7 +10190,7 @@
     {
       "ref": "pkg:rpm/suse/libicu73_2@73.2-150000.1.7.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgcc_s1@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libicu73_2-ledata@73.2-150000.1.7.1?arch=noarch&distro=sles-15.7",
         "pkg:rpm/suse/libstdc%2B%2B6@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7",
@@ -10200,32 +10200,32 @@
     {
       "ref": "pkg:rpm/suse/libidn2-0@2.2.0-3.6.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libunistring2@0.9.10-1.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libip4tc2@1.8.7-1.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libjitterentropy3@3.4.1-150000.1.12.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libkeyutils1@1.6.3-5.6.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libkmod2@29-150600.13.6.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/liblzma5@5.4.1-150600.3.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libopenssl3@3.5.0-150700.5.56.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libz1@1.2.13-150500.4.6.1?arch=x86_64&distro=sles-15.7",
@@ -10235,14 +10235,14 @@
     {
       "ref": "pkg:rpm/suse/libksba8@1.6.4-150600.1.2?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgpg-error0@1.50-150700.1.8?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libldap-2_4-2@2.4.46-150600.25.3.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libldap-data@2.4.46-150600.25.3.1?arch=noarch&distro=sles-15.7",
         "pkg:rpm/suse/libopenssl3@3.5.0-150700.5.56.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libsasl2-3@2.1.28-150600.7.17.1?arch=x86_64&distro=sles-15.7"
@@ -10255,33 +10255,33 @@
     {
       "ref": "pkg:rpm/suse/liblua5_3-5@5.3.6-3.6.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/liblz4-1@1.9.4-150600.1.4?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/liblzma5@5.4.1-150600.3.6.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libmagic1@5.32-7.14.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
         "pkg:rpm/suse/file-magic@5.32-7.14.1?arch=noarch&distro=sles-15.7",
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libz1@1.2.13-150500.4.6.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libmount1@2.40.4-150700.4.21.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libblkid1@2.40.4-150700.4.21.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libselinux1@3.5-150600.3.3.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -10289,7 +10289,7 @@
     {
       "ref": "pkg:rpm/suse/libncurses6@6.1-150000.5.33.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgcc_s1@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libstdc%2B%2B6@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/terminfo-base@6.1-150000.5.33.1?arch=x86_64&distro=sles-15.7"
@@ -10298,32 +10298,32 @@
     {
       "ref": "pkg:rpm/suse/libnghttp2-14@1.64.0-150700.3.6.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libnpth0@1.5-2.11?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libnsl2@1.2.0-2.44?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libtirpc3@1.3.4-150300.3.31.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libnuma1@2.0.14.20.g4ee5e0c-150400.1.24?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libopenssl-3-fips-provider@3.5.0-150700.5.56.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libjitterentropy3@3.4.1-150000.1.12.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libopenssl3@3.5.0-150700.5.56.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -10332,7 +10332,7 @@
       "ref": "pkg:rpm/suse/libopenssl1_1@1.1.1w-150700.11.35.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
         "pkg:rpm/suse/crypto-policies@20250714.cd6043a-150700.6.7.1?arch=noarch&distro=sles-15.7",
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libjitterentropy3@3.4.1-150000.1.12.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libz1@1.2.13-150500.4.6.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -10341,7 +10341,7 @@
       "ref": "pkg:rpm/suse/libopenssl3@3.5.0-150700.5.56.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
         "pkg:rpm/suse/crypto-policies@20250714.cd6043a-150700.6.7.1?arch=noarch&distro=sles-15.7",
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libjitterentropy3@3.4.1-150000.1.12.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libz1@1.2.13-150500.4.6.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -10349,26 +10349,26 @@
     {
       "ref": "pkg:rpm/suse/libp11-kit0@0.23.22-150500.8.3.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libffi7@3.2.1.git259-10.8?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libpcre2-8-0@10.42-150600.3.6.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libpopt0@1.16-3.22?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libpsl5@0.20.1-150000.3.3.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libidn2-0@2.2.0-3.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libunistring2@0.9.10-1.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -10376,33 +10376,33 @@
     {
       "ref": "pkg:rpm/suse/libpython3_6m1_0@3.6.15-150300.10.134.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/python3-base@3.6.15-150300.10.134.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libreadline7@7.0-150400.27.13.3?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libncurses6@6.1-150000.5.33.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libsasl2-3@2.1.28-150600.7.17.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libseccomp2@2.5.4-150400.4.3.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libselinux1@3.5-150600.3.3.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libpcre2-8-0@10.42-150600.3.6.1?arch=x86_64&distro=sles-15.7"
       ]
     },
@@ -10413,7 +10413,7 @@
     {
       "ref": "pkg:rpm/suse/libsemanage2@3.5-150600.1.48?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libaudit1@3.0.6-150400.4.16.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libbz2-1@1.0.8-150400.3.4.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libselinux1@3.5-150600.3.3.1?arch=x86_64&distro=sles-15.7",
@@ -10424,13 +10424,13 @@
     {
       "ref": "pkg:rpm/suse/libsepol2@3.5-150600.1.49?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libsigc-2_0-0@2.12.1-150600.1.2?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgcc_s1@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libstdc%2B%2B6@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -10438,13 +10438,13 @@
     {
       "ref": "pkg:rpm/suse/libsmartcols1@2.40.4-150700.4.21.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
-      "ref": "pkg:rpm/suse/libsolv-tools-base@0.7.40-150700.11.13.1?arch=x86_64&distro=sles-15.7",
+      "ref": "pkg:rpm/suse/libsolv-tools-base@0.7.41-150700.11.16.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libbz2-1@1.0.8-150400.3.4.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/liblzma5@5.4.1-150600.3.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libxml2-2@2.12.10-150700.4.19.1?arch=x86_64&distro=sles-15.7",
@@ -10454,9 +10454,9 @@
       ]
     },
     {
-      "ref": "pkg:rpm/suse/libsqlite3-0@3.53.2-150000.3.42.1?arch=x86_64&distro=sles-15.7",
+      "ref": "pkg:rpm/suse/libsqlite3-0@3.54.1-150000.3.47.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
@@ -10466,7 +10466,7 @@
     {
       "ref": "pkg:rpm/suse/libssh4@0.9.8-150600.11.15.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/krb5@1.20.1-150600.11.26.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libopenssl3@3.5.0-150700.5.56.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libssh-config@0.9.8-150600.11.15.1?arch=x86_64&distro=sles-15.7",
@@ -10476,14 +10476,14 @@
     {
       "ref": "pkg:rpm/suse/libstdc%2B%2B6@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgcc_s1@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libsubid5@4.17.2-150600.17.24.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libacl1@2.4.0-150000.4.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libattr1@2.6.0-150000.4.3.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libaudit1@3.0.6-150400.4.16.1?arch=x86_64&distro=sles-15.7",
@@ -10497,7 +10497,7 @@
     {
       "ref": "pkg:rpm/suse/libsystemd0@254.27-150600.4.74.3?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libcap2@2.63-150400.3.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgcrypt20@1.11.0-150700.5.10.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/liblz4-1@1.9.4-150600.1.4?arch=x86_64&distro=sles-15.7",
@@ -10508,14 +10508,14 @@
     {
       "ref": "pkg:rpm/suse/libtasn1-6@4.13-150000.4.14.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libtasn1@4.13-150000.4.14.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libtasn1@4.13-150000.4.14.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/info@6.5-4.17?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libtasn1-6@4.13-150000.4.14.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -10527,7 +10527,7 @@
     {
       "ref": "pkg:rpm/suse/libtirpc3@1.3.4-150300.3.31.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/krb5@1.20.1-150600.11.26.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libtirpc-netconfig@1.3.4-150300.3.31.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -10535,20 +10535,20 @@
     {
       "ref": "pkg:rpm/suse/libudev1@254.27-150600.4.74.3?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libcap2@2.63-150400.3.6.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libunistring2@0.9.10-1.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/liburing1@0.6-2.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
@@ -10558,14 +10558,14 @@
     {
       "ref": "pkg:rpm/suse/libusb-1_0-0@1.0.24-150400.3.6.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libudev1@254.27-150600.4.74.3?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libutempter0@1.1.6-3.42?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/permissions@20250826-150700.16.5.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/system-group-hardware@20170617-150400.24.2.1?arch=noarch&distro=sles-15.7"
       ]
@@ -10573,19 +10573,19 @@
     {
       "ref": "pkg:rpm/suse/libuuid1@2.40.4-150700.4.21.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libverto1@0.2.6-3.20?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libxml2-2@2.12.10-150700.4.19.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/liblzma5@5.4.1-150600.3.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libz1@1.2.13-150500.4.6.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -10593,7 +10593,7 @@
     {
       "ref": "pkg:rpm/suse/libxslt1@1.1.34-150400.3.16.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgcrypt20@1.11.0-150700.5.10.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libxml2-2@2.12.10-150700.4.19.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -10601,7 +10601,7 @@
     {
       "ref": "pkg:rpm/suse/libyaml-cpp0_6@0.6.3-150400.4.3.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgcc_s1@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libstdc%2B%2B6@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -10609,13 +10609,13 @@
     {
       "ref": "pkg:rpm/suse/libz1@1.2.13-150500.4.6.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/libzck1@1.5.1-150700.3.3.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libopenssl3@3.5.0-150700.5.56.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libzstd1@1.5.7-150700.1.2?arch=x86_64&distro=sles-15.7"
       ]
@@ -10623,7 +10623,7 @@
     {
       "ref": "pkg:rpm/suse/libzio1@1.06-2.20?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libbz2-1@1.0.8-150400.3.4.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/liblzma5@5.4.1-150600.3.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libz1@1.2.13-150500.4.6.1?arch=x86_64&distro=sles-15.7"
@@ -10632,23 +10632,23 @@
     {
       "ref": "pkg:rpm/suse/libzstd1@1.5.7-150700.1.2?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
-      "ref": "pkg:rpm/suse/libzypp@17.38.16-150700.6.19.1?arch=x86_64&distro=sles-15.7",
+      "ref": "pkg:rpm/suse/libzypp@17.38.17-150700.6.22.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libboost_thread1_66_0@1.66.0-150200.12.7.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libbz2-1@1.0.8-150400.3.4.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libcurl4@8.22.0-150700.7.33.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgcc_s1@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libglib-2_0-0@2.78.6-150600.4.41.1?arch=x86_64&distro=sles-15.7",
-        "pkg:rpm/suse/libgpgme11@1.23.0-150600.3.5.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/libgpgme11@1.23.0-150600.3.8.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/liblzma5@5.4.1-150600.3.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libopenssl3@3.5.0-150700.5.56.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libsigc-2_0-0@2.12.1-150600.1.2?arch=x86_64&distro=sles-15.7",
-        "pkg:rpm/suse/libsolv-tools-base@0.7.40-150700.11.13.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/libsolv-tools-base@0.7.41-150700.11.16.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libstdc%2B%2B6@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libudev1@254.27-150600.4.74.3?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libxml2-2@2.12.10-150700.4.19.1?arch=x86_64&distro=sles-15.7",
@@ -10666,7 +10666,7 @@
     {
       "ref": "pkg:rpm/suse/ncurses-utils@6.1-150000.5.33.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libncurses6@6.1-150000.5.33.1?arch=x86_64&distro=sles-15.7"
       ]
     },
@@ -10680,7 +10680,7 @@
       "ref": "pkg:rpm/suse/openssl-3@3.5.0-150700.5.56.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
         "pkg:rpm/suse/crypto-policies@20250714.cd6043a-150700.6.7.1?arch=noarch&distro=sles-15.7",
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libopenssl3@3.5.0-150700.5.56.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/openssl@3.5.0-150700.3.4.1?arch=noarch&distro=sles-15.7"
       ]
@@ -10694,7 +10694,7 @@
     {
       "ref": "pkg:rpm/suse/p11-kit-tools@0.23.22-150500.8.3.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libp11-kit0@0.23.22-150500.8.3.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libtasn1-6@4.13-150000.4.14.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -10702,7 +10702,7 @@
     {
       "ref": "pkg:rpm/suse/p11-kit@0.23.22-150500.8.3.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libp11-kit0@0.23.22-150500.8.3.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libtasn1-6@4.13-150000.4.14.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -10710,14 +10710,14 @@
     {
       "ref": "pkg:rpm/suse/pam-config@1.1-150600.16.8.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/pam@1.3.0-150000.6.89.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/pam@1.3.0-150000.6.89.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libaudit1@3.0.6-150400.4.16.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libcrack2@2.9.11-150600.1.90?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libcrypt1@4.4.15-150300.4.7.1?arch=x86_64&distro=sles-15.7",
@@ -10744,14 +10744,14 @@
     {
       "ref": "pkg:rpm/suse/perl-base@5.26.1-150300.17.23.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libcrypt1@4.4.15-150300.4.7.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/perl@5.26.1-150300.17.23.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libbz2-1@1.0.8-150400.3.4.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libcrypt1@4.4.15-150300.4.7.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgdbm4@1.12-1.418?arch=x86_64&distro=sles-15.7",
@@ -10765,7 +10765,7 @@
         "pkg:rpm/suse/coreutils@8.32-150400.9.12.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/diffutils@3.6-4.3.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/fillup@1.42-2.18?arch=x86_64&distro=sles-15.7",
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/grep@3.11-150700.1.8?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libcap2@2.63-150400.3.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/system-user-root@20190513-3.3.1?arch=noarch&distro=sles-15.7"
@@ -10774,7 +10774,7 @@
     {
       "ref": "pkg:rpm/suse/pgaudit_18@18.1-1PGDG.sles15.7?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libopenssl3@3.5.0-150700.5.56.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/postgresql18-libs@18.7-4200001PGDG.sles15.7?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/postgresql18-server@18.7-4200001PGDG.sles15.7?arch=x86_64&distro=sles-15.7"
@@ -10783,7 +10783,7 @@
     {
       "ref": "pkg:rpm/suse/pgvector_18@1.0.0-1PGDG.sles15.7?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/postgresql18-libs@18.7-4200001PGDG.sles15.7?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/postgresql18-server@18.7-4200001PGDG.sles15.7?arch=x86_64&distro=sles-15.7"
       ]
@@ -10791,7 +10791,7 @@
     {
       "ref": "pkg:rpm/suse/pinentry@1.1.0-4.3.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/info@6.5-4.17?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libassuan0@2.5.5-150000.4.7.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgpg-error0@1.50-150700.1.8?arch=x86_64&distro=sles-15.7",
@@ -10801,14 +10801,14 @@
     {
       "ref": "pkg:rpm/suse/pkg-config@0.29.2-150600.15.6.3?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libglib-2_0-0@2.78.6-150600.4.41.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/postgresql18-contrib@18.7-4200001PGDG.sles15.7?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/liblz4-1@1.9.4-150600.1.4?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libopenssl3@3.5.0-150700.5.56.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libpython3_6m1_0@3.6.15-150300.10.134.1?arch=x86_64&distro=sles-15.7",
@@ -10826,7 +10826,7 @@
     {
       "ref": "pkg:rpm/suse/postgresql18-libs@18.7-4200001PGDG.sles15.7?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/krb5@1.20.1-150600.11.26.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libldap-2_4-2@2.4.46-150600.25.3.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libopenssl3@3.5.0-150700.5.56.1?arch=x86_64&distro=sles-15.7"
@@ -10835,7 +10835,7 @@
     {
       "ref": "pkg:rpm/suse/postgresql18-server@18.7-4200001PGDG.sles15.7?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/krb5@1.20.1-150600.11.26.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libicu73_2@73.2-150000.1.7.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libldap-2_4-2@2.4.46-150600.25.3.1?arch=x86_64&distro=sles-15.7",
@@ -10858,7 +10858,7 @@
     {
       "ref": "pkg:rpm/suse/postgresql18@18.7-4200001PGDG.sles15.7?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libicu73_2@73.2-150000.1.7.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/liblz4-1@1.9.4-150600.1.4?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libnuma1@2.0.14.20.g4ee5e0c-150400.1.24?arch=x86_64&distro=sles-15.7",
@@ -10873,7 +10873,7 @@
     {
       "ref": "pkg:rpm/suse/python3-base@3.6.15-150300.10.134.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libbz2-1@1.0.8-150400.3.4.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libcrypt1@4.4.15-150300.4.7.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libexpat1@2.10.0-150700.3.21.1?arch=x86_64&distro=sles-15.7",
@@ -10896,7 +10896,7 @@
         "pkg:rpm/suse/coreutils@8.32-150400.9.12.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/diffutils@3.6-4.3.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/fillup@1.42-2.18?arch=x86_64&distro=sles-15.7",
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/grep@3.11-150700.1.8?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libacl1@2.4.0-150000.4.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libbz2-1@1.0.8-150400.3.4.1?arch=x86_64&distro=sles-15.7",
@@ -10917,7 +10917,7 @@
     {
       "ref": "pkg:rpm/suse/sed@4.9-150600.3.3.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libacl1@2.4.0-150000.4.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libselinux1@3.5-150600.3.3.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -10925,7 +10925,7 @@
     {
       "ref": "pkg:rpm/suse/shadow@4.17.2-150600.17.24.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libacl1@2.4.0-150000.4.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libattr1@2.6.0-150000.4.3.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libaudit1@3.0.6-150400.4.16.1?arch=x86_64&distro=sles-15.7",
@@ -10967,7 +10967,7 @@
     {
       "ref": "pkg:rpm/suse/sles-release@15.7-150700.67.6.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
@@ -11027,7 +11027,7 @@
         "pkg:rpm/suse/coreutils@8.32-150400.9.12.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/dbus-1@1.12.2-150400.18.8.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/findutils@4.10.0-150700.2.6?arch=x86_64&distro=sles-15.7",
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/kbd@2.4.0-150700.15.10.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libacl1@2.4.0-150000.4.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libapparmor1@3.1.7-150600.5.15.1?arch=x86_64&distro=sles-15.7",
@@ -11060,7 +11060,7 @@
     {
       "ref": "pkg:rpm/suse/tar@1.34-150000.3.45.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libacl1@2.4.0-150000.4.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libselinux1@3.5-150600.3.3.1?arch=x86_64&distro=sles-15.7"
       ]
@@ -11074,19 +11074,19 @@
     {
       "ref": "pkg:rpm/suse/timezone@2026e-150600.91.15.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/update-alternatives@1.19.0.4-150000.4.7.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7"
       ]
     },
     {
       "ref": "pkg:rpm/suse/util-linux@2.40.4-150700.4.21.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libaudit1@3.0.6-150400.4.16.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libblkid1@2.40.4-150700.4.21.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libcap-ng0@0.7.9-4.37?arch=x86_64&distro=sles-15.7",
@@ -11106,15 +11106,15 @@
       ]
     },
     {
-      "ref": "pkg:rpm/suse/zypper@1.14.101-150700.13.12.1?arch=x86_64&distro=sles-15.7",
+      "ref": "pkg:rpm/suse/zypper@1.14.102-150700.13.15.1?arch=x86_64&distro=sles-15.7",
       "dependsOn": [
-        "pkg:rpm/suse/glibc@2.38-150600.14.61.1?arch=x86_64&distro=sles-15.7",
+        "pkg:rpm/suse/glibc@2.38-150600.14.64.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libaugeas0@1.14.1-150600.3.3.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libgcc_s1@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libreadline7@7.0-150400.27.13.3?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libstdc%2B%2B6@16.2.0%2Bgit9497-150000.1.6.1?arch=x86_64&distro=sles-15.7",
         "pkg:rpm/suse/libxml2-2@2.12.10-150700.4.19.1?arch=x86_64&distro=sles-15.7",
-        "pkg:rpm/suse/libzypp@17.38.16-150700.6.19.1?arch=x86_64&distro=sles-15.7"
+        "pkg:rpm/suse/libzypp@17.38.17-150700.6.22.1?arch=x86_64&distro=sles-15.7"
       ]
     }
   ],
